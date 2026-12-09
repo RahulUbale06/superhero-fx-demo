@@ -1,0 +1,107 @@
+
+body {
+    margin: 0;
+    overflow: hidden;
+    background: linear-gradient(
+        135deg,
+        #17152e,
+        #292653,
+        #42316b
+    );
+}
+
+#app {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Developer Nameplate */
+.nameplate {
+    position: absolute;
+    top: 12%;
+left: calc(50% + 0.5vw);
+transform: translateX(-50%);
+
+    padding: 18px 35px;
+    min-width: 300px;
+
+    text-align: center;
+    background: linear-gradient(
+        145deg,
+        #17133d,
+        #292052
+    );
+
+    border: 3px solid #a855f7;
+    border-radius: 14px;
+
+    box-shadow:
+        0 0 10px #a855f7,
+        0 0 25px rgba(168, 85, 247, 0.6),
+        inset 0 0 15px rgba(168, 85, 247, 0.2);
+
+    z-index: 100;
+
+    animation: nameplateFloat 3s ease-in-out infinite;
+}
+
+.nameplate h1 {
+    margin: 5px 0;
+    color: #ffffff;
+
+    font-family: Arial, sans-serif;
+    font-size: 28px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+.nameplate h1 span {
+    color: #facc15;
+    text-shadow: 0 0 12px rgba(250, 204, 21, 0.6);
+}
+
+.code-icon {
+    color: #facc15;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.nameplate-line {
+    height: 3px;
+    width: 70%;
+    margin: 12px auto 0;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #facc15,
+        #a855f7,
+        transparent
+    );
+    border-radius: 10px;
+}
+
+/* Gentle floating effect */
+@keyframes nameplateFloat {
+    0%, 100% {
+        margin-top: 0;
+    }
+
+    50% {
+        margin-top: 8px;
+    }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .nameplate {
+        min-width: 220px;
+        padding: 14px 20px;
+    }
+
+    .nameplate h1 {
+        font-size: 21px;
+    }
+}
